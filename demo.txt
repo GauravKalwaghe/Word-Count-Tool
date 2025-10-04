@@ -1,0 +1,15 @@
+This program will:
+
+Read a text file.
+
+Count:
+
+Number of lines
+
+Number of words
+
+Number of characters
+
+Perform word frequency analysis (most common words).
+
+Display results in a structured format.
